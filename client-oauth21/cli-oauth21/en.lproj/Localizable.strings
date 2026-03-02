@@ -1,0 +1,52 @@
+"login_title" = "OAuth 2.1 Demo";
+"login_subtitle" = "OAuth 2.1 Authentication Flow";
+"error_title" = "Error";
+"ok" = "OK";
+"processing" = "Processing...";
+
+"step1_title" = "Step 1: Enter Credentials";
+"username" = "Username";
+"password" = "Password";
+
+"step2_title" = "Step 2: Client Registration";
+"step2_subtitle" = "Register this app as an OAuth client";
+"register_client" = "Register Client";
+
+"step3_title" = "Step 3: User Registration";
+"step3_subtitle" = "Create a new user account";
+"register_user" = "Register User";
+
+"step4_title" = "Step 4: Authentication";
+"step4_subtitle" = "Complete OAuth 2.1 authentication flow";
+"reauth_title" = "Re-authenticate";
+"reauth_subtitle" = "Authenticate with existing user";
+"authenticate" = "Authenticate";
+"sign_in" = "Sign In";
+
+"reset" = "Reset Flow";
+"reset_hint" = "This will clear all progress";
+
+"profile_title" = "Profile";
+"main_screen" = "Main Screen";
+"user_profile" = "User profile";
+"field_id" = "ID";
+"field_username" = "Username";
+"field_updated" = "Updated";
+"expires_in" = "Expires in:";
+"refresh_token" = "Refresh token";
+"logout" = "Logout";
+"time_min" = "%d min";
+"time_h_m" = "%dh %dmin";
+
+"banner_logged_in" = "Logged in";
+"banner_token_refreshed" = "Token refreshed";
+"banner_logged_out" = "Logged out";
+
+"error_400" = "Invalid request. Check data.";
+"error_401" = "Session expired. Log in again.";
+"error_429" = "Too many attempts. Please wait.";
+"error_network" = "No server connection.";
+"error_server" = "Server error.";
+"error_invalid_url" = "Invalid server URL.";
+"error_not_authenticated" = "Not authenticated.";
+"error_decoding" = "Invalid server response.";

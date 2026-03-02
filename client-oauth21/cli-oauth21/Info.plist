@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BASE_URL</key>
+	<string>http://localhost:3000</string>
+	<key>KEYCHAIN_ACCESS_KEY</key>
+	<string> access_token</string>
+	<key>KEYCHAIN_REFRESH_KEY</key>
+	<string> refresh_token</string>
+	<key>OAUTH_CLIENT_NAME</key>
+	<string>Demo iOS App</string>
+</dict>
+</plist>

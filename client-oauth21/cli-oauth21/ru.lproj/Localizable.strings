@@ -1,0 +1,52 @@
+"login_title" = "OAuth 2.1 Демо";
+"login_subtitle" = "Поток аутентификации OAuth 2.1";
+"error_title" = "Ошибка";
+"ok" = "ОК";
+"processing" = "Обработка...";
+
+"step1_title" = "Шаг 1: Введите данные";
+"username" = "Логин";
+"password" = "Пароль";
+
+"step2_title" = "Шаг 2: Регистрация клиента";
+"step2_subtitle" = "Зарегистрировать приложение как OAuth-клиент";
+"register_client" = "Зарегистрировать клиента";
+
+"step3_title" = "Шаг 3: Регистрация пользователя";
+"step3_subtitle" = "Создать нового пользователя";
+"register_user" = "Зарегистрировать пользователя";
+
+"step4_title" = "Шаг 4: Вход";
+"step4_subtitle" = "Выполнить OAuth 2.1 вход";
+"reauth_title" = "Повторный вход";
+"reauth_subtitle" = "Войти существующим пользователем";
+"authenticate" = "Войти";
+"sign_in" = "Войти";
+
+"reset" = "Сбросить";
+"reset_hint" = "Сбрасывает прогресс";
+
+"profile_title" = "Профиль";
+"main_screen" = "Главный экран";
+"user_profile" = "Профиль пользователя";
+"field_id" = "ID";
+"field_username" = "Имя пользователя";
+"field_updated" = "Дата обновления";
+"expires_in" = "Истекает через:";
+"refresh_token" = "Обновить токен";
+"logout" = "Выйти";
+"time_min" = "%d мин";
+"time_h_m" = "%dч %dмин";
+
+"banner_logged_in" = "Вход выполнен";
+"banner_token_refreshed" = "Токен обновлён";
+"banner_logged_out" = "Выход выполнен";
+
+"error_400" = "Некорректный запрос. Проверьте данные.";
+"error_401" = "Сессия истекла. Войдите снова.";
+"error_429" = "Слишком много попыток. Подождите.";
+"error_network" = "Нет соединения с сервером.";
+"error_server" = "Ошибка сервера.";
+"error_invalid_url" = "Неверный адрес сервера.";
+"error_not_authenticated" = "Требуется вход.";
+"error_decoding" = "Некорректный ответ сервера.";
